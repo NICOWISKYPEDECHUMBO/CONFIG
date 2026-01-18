@@ -1,0 +1,14 @@
+:root { --bg: #0b1220; --card: rgba(255,255,255,.06); --card2: rgba(255,255,255,.10); }
+body { background: radial-gradient(1200px 600px at 20% 10%, rgba(99,102,241,.22), transparent 55%),
+               radial-gradient(1000px 600px at 80% 30%, rgba(16,185,129,.18), transparent 55%),
+               radial-gradient(1200px 700px at 50% 90%, rgba(245,158,11,.12), transparent 55%),
+               var(--bg);
+       color: #e5e7eb; }
+.glass { background: var(--card); border: 1px solid rgba(255,255,255,.10); box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.chip { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.10); }
+.kbd { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+textarea { background: rgba(0,0,0,.25) !important; border-color: rgba(255,255,255,.12) !important; }
+.gridCards { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.badge { background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.12); }
+.sectionTitle { letter-spacing: .02em; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
